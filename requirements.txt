@@ -1,0 +1,8 @@
+streamlit>=1.32.0        # Framework para la interfaz web
+supabase>=2.4.0          # Cliente oficial de Supabase para Python
+scikit-learn>=1.4.0      # Machine Learning (Regresión Lineal)
+pandas>=2.2.0            # Manipulación de datos
+numpy>=1.26.0            # Cálculos numéricos
+plotly>=5.20.0           # Gráficos interactivos
+python-dotenv>=1.0.0     # Leer variables de entorno desde .env
+groq>=0.9.0                    # Cliente oficial de Groq (chatbot IA, gratuito sin tarjeta)
